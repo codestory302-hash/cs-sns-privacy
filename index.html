@@ -69,9 +69,11 @@ tbody th{font-weight:600;width:24%}
 <p>댓글, 메시지, 팔로워 목록은 읽지 않습니다. Instagram에 로그인할 때 Meta의 설정에 따라 메시지 관리 권한이 함께 표시될 수 있지만, CS_SNS는 메시지를 읽거나 보내지 않습니다.</p>
 </section>
 <section id="sns"><h2>3. SNS마다 연결하는 방식</h2><table><thead><tr><th scope="col">SNS</th><th scope="col">연결하는 방식</th></tr></thead><tbody>
+<tr><th scope="row">Facebook</th><td data-l="연결하는 방식">Meta가 제공하는 API로 이용자가 관리하는 페이지의 정보를 확인하고 글을 올립니다.</td></tr>
 <tr><th scope="row">Instagram</th><td data-l="연결하는 방식">Meta가 제공하는 API로 계정 정보를 확인하고 글을 올립니다.</td></tr>
 <tr><th scope="row">Threads</th><td data-l="연결하는 방식">Threads API로 계정 정보를 확인하고 글을 올립니다.</td></tr>
 <tr><th scope="row">YouTube</th><td data-l="연결하는 방식">YouTube API 서비스로 채널 정보를 확인하고 영상을 올립니다.</td></tr>
+<tr><th scope="row">X</th><td data-l="연결하는 방식">이용자가 입력한 아이디만 저장합니다. X에 자동으로 연결하지 않으며, X의 글쓰기 창에 글을 채워 주면 이용자가 직접 올립니다.</td></tr>
 <tr><th scope="row">TikTok</th><td data-l="연결하는 방식">이용자가 입력한 아이디만 저장합니다. TikTok에 자동으로 연결하지 않으며, 이용자가 직접 올립니다.</td></tr>
 </tbody></table>
 <p>YouTube에 올릴 때는 <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube 서비스 약관</a>과 <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a>이 함께 적용됩니다. CS_SNS는 Google API로 받은 정보를 <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API 서비스 사용자 데이터 정책</a>(제한적 사용 요건 포함)에 따라 다룹니다.</p>
@@ -79,7 +81,7 @@ tbody th{font-weight:600;width:24%}
 <section id="share"><h2>4. 정보를 받는 곳</h2>
 <p>아래 경우를 빼면 정보를 다른 곳에 주지 않습니다.</p>
 <ul>
-<li><strong>이용자가 고른 SNS:</strong> 글을 올리면 그 글과 사진, 영상이 해당 SNS로 전송됩니다. 그 뒤에는 <a href="https://www.facebook.com/privacy/policy/" rel="noopener">Meta</a>, <a href="https://policies.google.com/privacy" rel="noopener">Google</a> 등 각 SNS의 개인정보처리방침이 적용됩니다.</li>
+<li><strong>이용자가 고른 SNS:</strong> 글을 올리면 그 글과 사진, 영상이 해당 SNS로 전송됩니다. X는 이용자가 글쓰기 창으로 이동할 때, 올리기 전이라도 쓴 글이 X로 전송됩니다. 그 뒤에는 <a href="https://www.facebook.com/privacy/policy/" rel="noopener">Meta</a>, <a href="https://policies.google.com/privacy" rel="noopener">Google</a>, <a href="https://x.com/privacy" rel="noopener">X</a> 등 각 SNS의 개인정보처리방침이 적용됩니다.</li>
 <li><strong>사진과 영상의 임시 주소:</strong> Instagram과 Threads는 주소로 파일을 받아 갑니다. 그래서 CS_SNS가 이용자의 PC에 있는 파일의 임시 주소를 만들고, 3시간 뒤에 닫습니다.</li>
 <li><strong>이용자가 켠 AI Agent:</strong> 이용자가 연결을 켜면 같은 PC에서 도는 AI Agent가 계정 이름과 글, 올린 결과를 볼 수 있습니다. 외부 AI 서비스를 쓰면 그 내용이 해당 서비스로 전송될 수 있습니다. 로그인 정보와 앱 키는 알려 주지 않으며, 연결은 언제든 끌 수 있습니다.</li>
 <li><strong>법에 따른 요청:</strong> 법에 따라 제출해야 하는 경우입니다.</li>
@@ -99,7 +101,7 @@ tbody th{font-weight:600;width:24%}
 <li><strong>로그인 정보 지우기:</strong> CS_SNS의 계정 화면에서 해당 SNS의 로그아웃을 누릅니다.</li>
 <li><strong>SNS에 남은 앱 허용 지우기:</strong> 로그아웃해도 SNS에는 앱 허용이 남습니다. 아래에서 CS_SNS를 지웁니다.
 <ul>
-<li>Instagram: <a href="https://www.facebook.com/settings?tab=business_tools" rel="noopener">Facebook 설정의 비즈니스 통합</a></li>
+<li>Facebook, Instagram: <a href="https://www.facebook.com/settings?tab=business_tools" rel="noopener">Facebook 설정의 비즈니스 통합</a></li>
 <li>Threads: <a href="https://www.threads.com/settings/website_permissions" rel="noopener">Threads 설정의 웹사이트 권한</a></li>
 <li>YouTube: <a href="https://security.google.com/settings/security/permissions" rel="noopener">Google 계정의 보안 설정</a></li>
 </ul></li>
